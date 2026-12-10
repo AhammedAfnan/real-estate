@@ -13,7 +13,7 @@ export default function Hero() {
     justify-center overflow-hidden bg-onyx text-white">
 
       {/* Cinematic background */}
-      <div className="absolute inset-0 bg-[url('/images/hero.jpg')]
+      <div className="absolute inset-0 bg-[url('/images/hero.png')]
       bg-cover bg-center">
         {!reduceMotion && (
           <video
@@ -21,7 +21,7 @@ export default function Hero() {
             muted
             loop
             playsInline
-            poster="/images/hero.jpg"
+            poster="/images/hero.png"
             className="h-full w-full object-cover"
           >
             <source src="/videos/hero.mp4" type="video/mp4" />

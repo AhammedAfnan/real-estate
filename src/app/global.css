@@ -72,3 +72,22 @@ html.lenis body {
     transition-duration: 0.01ms !important;
   }
 }
+
+section[id] {
+  scroll-margin-top: 100px;
+}
+
+:focus-visible {
+  outline: 2px solid #b89b72;
+  outline-offset: 5px;
+}
+
+select option {
+  background-color: #f5f1e8;
+  color: #111111;
+}
+
+#contact select option {
+  background-color: #111111;
+  color: #f5f1e8;
+}

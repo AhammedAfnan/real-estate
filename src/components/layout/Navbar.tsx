@@ -8,8 +8,9 @@ import { AnimatePresence, motion } from "framer-motion";
 
 const links = [
   { label: "Home", href: "/" },
-  { label: "Properties", href: "#properties" },
+  { label: "Properties", href: "/properties" },
   { label: "Our Story", href: "#about" },
+  { label: "Destinations", href: "#destinations" },
   { label: "Contact", href: "#contact" },
 ];
 
